@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+  <h2>EventAura</h2>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<div class="add-box">
+  <input id="name" placeholder="Event Name">
+  <input id="date" placeholder="Date">
+  <input id="time" placeholder="Time">
+  <input id="location" placeholder="Location">
+  <input id="image" placeholder="Image URL">
+  <button onclick="addEvent()">Add Event</button>
+</div>
+
+<div id="events" class="events"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+body {
+  font-family: Arial;
+  background: #0f2027;
+  color: white;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-card {
+  background: #1c1c1c;
+  padding: 30px;
+}
+
+input {
+  margin: 5px;
+  padding: 8px;
+}
+
+button {
+  padding: 8px;
+  background: purple;
+  color: white;
+}
+
+.events {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.card {
+  background: #1c1c1c;
+  margin: 10px;
+  padding: 10px;
+}
+
+.card img {
+  width: 100%;
+}
